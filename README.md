@@ -272,11 +272,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Lottie**: For beautiful animations
 - **Community**: For feedback and contributions
 
-## 📞 **Support**
-
-- **Email**: support@quizuniverse.com
-- **Discord**: [Join our community](https://discord.gg/quizuniverse)
-- **Twitter**: [@QuizUniverse](https://twitter.com/QuizUniverse)
 
 ---
 

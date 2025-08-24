@@ -1,0 +1,32 @@
+name: my_first_app
+description: "Ultimate Professional Quiz Application - Revolutionary Learning Platform"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Animations
+  flutter_animate: ^4.2.0+1
+  lottie: ^2.7.0
+  percent_indicator: ^4.2.1
+  
+  # Localization & Accessibility
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/animations/
